@@ -2,6 +2,8 @@
 
 **CSC 300 Data Structures, Final Project (Fall 2026)**
 
+**Author:** Aagat Adhikari
+
 Maze Runner is a C++17 terminal program that generates random mazes and solves them with five search
 algorithms, animated cell by cell, so you can watch each data structure make its decisions. You can also
 play the maze yourself, step through a search one expansion at a time, and benchmark every structure.
