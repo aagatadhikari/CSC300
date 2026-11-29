@@ -1,0 +1,16 @@
+# Built programs
+maze_runner
+run_tests
+*.exe
+*.o
+*.obj
+build/
+cmake-build-*/
+.vs/
+.vscode/
+.idea/
+
+# Files the program writes while running
+leaderboard.txt
+benchmark_results.csv
+*.tmp
