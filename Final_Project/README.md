@@ -10,7 +10,7 @@ Every data structure is written from scratch. The project uses **no** `std::vect
 `std::queue`, `std::priority_queue`, `std::map`, `std::unordered_map`, `std::list` or `std::set`. The
 standard library is only used for text (`std::string`), input/output, timing and files.
 
-![Race mode: BFS's fewest-steps route (violet) vs. the cheapest route (gold)](screenshots/04_race.png)
+![Race mode: BFS's fewest-steps route (violet) vs. the cheapest route (gold)](screenshots/06_race.png)
 
 ## Features
 
@@ -130,9 +130,10 @@ screenshots/
 
 | | |
 | --- | --- |
-| ![Main menu](screenshots/01_menu.png) | ![BFS mid-animation](screenshots/02_bfs_animation.png) |
-| ![A* result](screenshots/03_astar_result.png) | ![Race mode](screenshots/04_race.png) |
-| ![Trace mode](screenshots/05_trace_mode.png) | ![Game mode with a hint](screenshots/06_game_hint.png) |
-| ![Win screen](screenshots/07_game_won.png) | ![Leaderboard](screenshots/08_leaderboard.png) |
-| ![Benchmark: search](screenshots/09_benchmark_search.png) | ![Benchmark: structures](screenshots/10_benchmark_structures.png) |
-| ![Unit tests](screenshots/11_tests.png) | |
+| ![Main menu](screenshots/01_menu.png) | ![BFS result](screenshots/02_bfs.png) |
+| ![DFS result](screenshots/03_dfs.png) | ![Dijkstra result](screenshots/04_dijkstra.png) |
+| ![A* result](screenshots/05_astar.png) | ![Race mode](screenshots/06_race.png) |
+| ![Trace mode](screenshots/07_trace_mode.png) | ![Game mode with a hint](screenshots/08_game_hint.png) |
+| ![Win screen](screenshots/09_game_won.png) | ![Leaderboard](screenshots/10_leaderboard.png) |
+| ![Benchmark: search](screenshots/11_benchmark_search.png) | ![Benchmark: structures](screenshots/12_benchmark_structures.png) |
+| ![Unit tests](screenshots/13_tests.png) | |
